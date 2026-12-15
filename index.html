@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>대법원장 탄핵안 가결 시국선언 모음</title>
+<meta name="description" content="2026년 12월 조희대 탄핵안 가결을 두고 전국 대학교·고등학교·중학교·초등학교에서 나온 시국선언문을 지역별로 모읍니다.">
+<meta property="og:title" content="대법원장 탄핵안 가결 시국선언 모음">
+<meta property="og:description" content="전국 학교에서 나온 시국선언문을 지역별로 모읍니다.">
+<meta name="theme-color" content="#f4f5fc">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%237b88f2'/%3E%3Cpath d='M8 5h16v22H8z' fill='%23fff'/%3E%3Cpath d='M11 9h10v4H11z' fill='%23bac4ff'/%3E%3Cpath d='M11 16h10M11 20h10M11 24h6' stroke='%23262b42' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@700;800&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#list">선언문 목록으로 건너뛰기</a>
+<p class="testbar" id="testbar" hidden>시험용 데이터를 보여 주고 있습니다. 학교와 단체는 모두 가상이며 실제 선언문이 아닙니다.</p>
+
+<div class="page">
+<header class="top" id="top">
+  <div class="title">
+    <h1>대법원장 탄핵안 가결 <span>시국선언 모음</span></h1>
+    <p>전국의 학교에서 나온 선언문을 찬반을 가리지 않고 모읍니다.</p>
+  </div>
+  <dl class="facts">
+    <div class="big"><dt>총 선언문</dt><dd id="f-total"></dd></div>
+    <div class="big"><dt>참여 대학교</dt><dd id="f-univ"></dd></div>
+    <div class="big"><dt>참여 초·중·고</dt><dd id="f-k12"></dd></div>
+    <div class="upd"><dt>최종 업데이트</dt><dd><time id="f-updated"></time></dd></div>
+  </dl>
+</header>
+
+  <nav class="tabs" id="tabs" aria-label="보기 전환">
+    <button type="button" data-tab="time">시간순</button>
+    <button type="button" data-tab="tree">학교별</button>
+    <button type="button" data-tab="map">지도</button>
+  </nav>
+
+  <section class="overview" id="overview" aria-labelledby="map-h">
+    <div class="pane-head"><h2 id="map-h"></h2><button type="button" class="link" id="all-regions" hidden>전국 보기</button></div>
+    <div id="map"></div>
+    <div class="legend" id="legend"></div>
+    <div class="stance">
+      <h2 id="stance-h"></h2>
+      <div class="bar" id="stance-bar" aria-hidden="true"></div>
+      <dl id="stance-keys"></dl>
+    </div>
+  </section>
+
+  <main class="list-pane" id="list" aria-labelledby="list-h" tabindex="-1">
+    <div class="filters" id="filters">
+      <label class="search"><span class="sr">학교·단체 검색</span><input type="search" id="q" placeholder="학교, 단체 검색" autocomplete="off"></label>
+      <label class="sel"><span class="sr">성향</span><select id="stance"></select></label>
+      <div class="seg" id="levels" role="group" aria-label="학교 분류"></div>
+      <div class="types" id="types" role="group" aria-label="대학 작성 주체"></div>
+    </div>
+    <div class="list-head">
+      <div><h2 id="list-h" aria-live="polite"></h2><p id="list-sub"></p></div>
+      <button type="button" class="link" id="reset" hidden>조건 지우기</button>
+      <div class="seg" id="order" role="group" aria-label="정렬"></div>
+    </div>
+    <div id="strip"></div>
+    <div id="items"></div>
+  </main>
+
+  <div class="scrim" id="scrim"></div>
+  <section class="view-pane" id="view" aria-labelledby="view-h" tabindex="-1"></section>
+</div>
+
+<footer class="foot" id="foot">
+  <p>성향은 선언문 본문에 드러난 탄핵안 가결에 대한 태도로 나눕니다. 초·중·고 학생 개인의 이름은 가립니다.</p>
+  <p>이미지 링크 검사 <time id="f-links"></time></p>
+</footer>
+
+<div class="tip" id="tip" hidden></div>
+<noscript><p class="testbar">이 사이트를 보려면 JavaScript를 켜야 합니다.</p></noscript>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/map-data.js"></script>
+<script src="data/statements.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
